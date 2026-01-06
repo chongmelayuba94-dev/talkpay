@@ -1,4 +1,3 @@
-
 ## Overview
 
 TalkPay is a decentralized on-chain therapy payment system built on the Stacks blockchain using Clarity smart contracts. It enables direct, secure fund transfers between clients and therapists for therapy sessions without intermediaries.
